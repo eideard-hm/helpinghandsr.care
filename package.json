@@ -3,29 +3,20 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "prisma generate && next dev --turbopack",
-    "build": "prisma generate && next build --turbopack",
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
     "start": "next start",
     "lint": "eslint",
     "test:e2e": "playwright test",
     "phoenix": "rm -rf ./node_modules && rm -rf pnpm-lock.yaml && pnpm install"
   },
   "dependencies": {
-    "@hookform/resolvers": "5.2.2",
-    "@prisma/client": "6.19.3",
-    "@supabase/supabase-js": "2.91.1",
     "@tabler/icons-react": "3.36.1",
     "clsx": "2.1.1",
-    "framer-motion": "12.29.0",
-    "googleapis": "159.0.0",
-    "hls.js": "1.6.15",
     "next": "15.5.19",
     "react": "19.2.4",
     "react-dom": "19.2.4",
-    "react-hook-form": "7.71.1",
-    "react-hot-toast": "2.6.0",
-    "tailwind-merge": "3.4.0",
-    "zod": "4.3.6"
+    "tailwind-merge": "3.4.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "3.3.5",
@@ -36,7 +27,6 @@
     "@types/react-dom": "19.2.3",
     "eslint": "9.39.2",
     "eslint-config-next": "15.5.19",
-    "prisma": "6.19.3",
     "tailwindcss": "4.1.18",
     "typescript": "5.9.3"
   },
