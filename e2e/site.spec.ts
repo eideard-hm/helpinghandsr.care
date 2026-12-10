@@ -41,9 +41,9 @@ test.describe('coming soon page', () => {
   test('stays indexable and shares the logo', async ({ page, request }) => {
     await page.goto('/');
 
-    const robots = await page.locator('meta[name="robots"]').getAttribute('content');
-    expect(robots).toContain('index');
-    expect(robots).not.toContain('noindex');
+    const robots = page.locator('meta[name="robots"]');
+    await expect(robots).toHaveCount(1);
+    await expect(robots).toHaveAttribute('content', /^index/);
 
     const ogImage = await page
       .locator('meta[property="og:image"]')
@@ -81,8 +81,14 @@ test.describe('unpublished content', () => {
       'href',
       WHATSAPP_HREF
     );
-    const robots = await page.locator('meta[name="robots"]').getAttribute('content');
-    expect(robots).toContain('noindex');
+    // Next.js adds its own noindex tag; none of the tags may allow indexing.
+    const robots = await page
+      .locator('meta[name="robots"]')
+      .evaluateAll((tags) => tags.map((tag) => tag.getAttribute('content')));
+    expect(robots.length).toBeGreaterThan(0);
+    for (const content of robots) {
+      expect(content).toContain('noindex');
+    }
   });
 
   test('the sitemap lists only the home page', async ({ request }) => {

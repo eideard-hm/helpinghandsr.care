@@ -13,7 +13,7 @@ type ComingSoonProps = {
  * line of copy and the WhatsApp booking button, nothing else.
  */
 export function ComingSoon({
-  eyebrow = 'Premium massage at home · Abu Dhabi',
+  eyebrow = 'Premium massage at home in Abu Dhabi',
 }: ComingSoonProps) {
   return (
     <main className='relative isolate grid min-h-dvh place-items-center overflow-hidden px-6 py-16'>
@@ -33,7 +33,7 @@ export function ComingSoon({
           className='mx-auto size-44 object-contain sm:size-52'
         />
 
-        <p className='mt-8 text-sm font-semibold tracking-[0.18em] text-brand-700 uppercase'>
+        <p className='mt-8 text-sm font-semibold tracking-[0.18em] text-balance text-brand-700 uppercase'>
           {eyebrow}
         </p>
         <h1 className='mt-3 text-4xl leading-tight font-bold text-balance sm:text-5xl'>

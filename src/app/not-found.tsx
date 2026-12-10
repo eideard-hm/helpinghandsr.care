@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 
 import { ComingSoon } from '@/components/ui/coming-soon';
 
+// Overrides the root "index, follow"; Next.js adds its own noindex tag as well.
 export const metadata: Metadata = {
   title: 'Page not found',
   robots: { index: false },
