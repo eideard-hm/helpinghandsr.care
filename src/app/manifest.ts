@@ -7,7 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: `${env.brandSEO} - Premium Massage at Home in Abu Dhabi`,
     short_name: env.brandSEO,
     description:
-      'Therapeutic home massage in Abu Dhabi: home visits, customized treatments, chronic pain relief, injury prevention and stress reduction.',
+      'Premium massage at home in Abu Dhabi. Our new website is coming soon; book on WhatsApp.',
     start_url: '/',
     display: 'standalone',
     background_color: '#f8fafc',
