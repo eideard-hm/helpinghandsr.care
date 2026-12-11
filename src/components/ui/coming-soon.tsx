@@ -28,7 +28,7 @@ export function ComingSoon({
           alt={`${env.brandSEO} Premium Massage logo`}
           width={500}
           height={500}
-          priority
+          preload
           sizes='13rem'
           className='mx-auto size-44 object-contain sm:size-52'
         />
